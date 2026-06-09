@@ -1,0 +1,15 @@
+# Python
+FLASK_PROJECT/env/
+FLASK_PROJECT/__pycache__/
+FLASK_PROJECT/**/__pycache__/
+FLASK_PROJECT/*.pyc
+FLASK_PROJECT/tasks.db
+FLASK_PROJECT/.env
+# Angular
+TaskArrow/node_modules/
+TaskArrow/dist/
+TaskArrow/.angular/
+
+# Common
+.DS_Store
+*.log
